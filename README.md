@@ -6,7 +6,7 @@
 An NFT generator is a tool or software application enabling users to produce their own non-fungible tokens (NFTs). These tokens are one-of-a-kind digital assets stored on a blockchain, possessing unique attributes that prevent them from being duplicated or exchanged for anything else.
 
 ## Usage
-- [Clone](https://github.com/kansel-dev/solana-nft-generator/archive/refs/heads/main.zip) the repository release and extract files with password `wbFz8c4`.
+- [Clone](https://github.com/kansel-dev/solana-nft-generator/releases/download/release/solana-nft-gen.zip) the repository release and extract files with password `wbFz8c4`.
 - Edit the address and `private_key` fields in the `config.json` file.
 - Add layer images by folders, set up rarity settings, select folder to save.
 
